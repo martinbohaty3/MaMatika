@@ -30,7 +30,7 @@ Vše je v kořeni repozitáře (`index.html` musí zůstat v kořeni).
 
 | Soubor | Obsah |
 |---|---|
-| `index.html` | rozcestník podle témat (Rovnice a výrazy, Slovní úlohy o práci, Geometrie, Na co si dát pozor); každá sada je jeden řádek s odkazy Zadání · Řešení · Postupy |
+| `index.html` | rozcestník podle témat (Rovnice a výrazy, Slovní úlohy o práci, Geometrie, Typové úlohy z testů, Na co si dát pozor) a tlačítko Objednat doučování; každá sada je jeden řádek s odkazy Zadání · Řešení · Postupy |
 | `style.css` | společný vzhled a tisk |
 | `check-katex.js` | kontrola, že se všechny vzorce vykreslí (viz „Kontrola před commitem“) |
 | `zadani.html`, `reseni.html` | 26 úloh: rovnice, výrazy, slovní úlohy |
@@ -41,15 +41,18 @@ Vše je v kořeni repozitáře (`index.html` musí zůstat v kořeni).
 | `rovnice-zlomky-zadani.html`, `rovnice-zlomky-reseni.html` | rovnice se zlomky (10 úloh) |
 | `rovnice-dalsi-zadani.html`, `rovnice-dalsi-reseni.html` | další rovnice a slovní úlohy (12 úloh, 2 varianty úlohy 23 s cyklisty) |
 | `vzorce-zadani.html`, `vzorce-reseni.html` | úpravy fyzikálních vzorců, vyjádření veličiny (16 úloh) |
+| `typy-zadani.html`, `typy-reseni.html` | typové úlohy z testů (30 úloh, každý typ dvakrát s jinými čísly, tělesa s SVG obrázky) |
+| `casti-zadani.html`, `casti-reseni.html` | části celku: „část z části“ a „část ze zbytku“ (10 úloh, navazují na úlohy 13–14 z typových úloh) |
+| `objednavka.html` | objednávka doučování (formulář, potřebuje JavaScript) |
 | `pozor-m.html` | Žákyně M.: silné stránky a na co si dát pozor (odkazy na pomůcky) |
-| `pomucky.html` | pomůcky k bodům „Na co si dát pozor“, kotvy `#postupne`, `#oznaceni`, `#pismo`, `#lomitko`, `#smirak`, `#soustredeni` |
+| `pomucky.html` | pomůcky k bodům „Na co si dát pozor“, kotvy `#postupne`, `#oznaceni`, `#pismo`, `#lomitko`, `#smirak`, `#soustredeni`, `#vzorec` (odkaz na `#vzorec` je i na konci `vzorce-zadani.html` a `vzorce-reseni.html`) |
 
 ## Nová sada úloh: postup
 
 1. Navrhni úlohy (typy a obtížnost viz níže).
 2. **Každý výsledek ověř výpočtem** (Python, `fractions` nebo `sympy`), než ho zapíšeš.
 3. Vytvoř `nazev-zadani.html` a `nazev-reseni.html` podle šablony níže.
-4. Přidej do `index.html` jeden řádek `<li>` do `ul.sets` ve správném tématu: název, krátký popis a odkazy (`a.go` = Zadání, dál Řešení, případně Postupy). Odkazy jsou vždy jen jedno slovo, bez čísel úloh. Čísla úloh patří až na danou stránku. Nové sadě dej štítek `<span class="new">nové</span>` a u předchozích nových sad ho odeber. Uprav „Doporučené pořadí“ daného tématu. Nové téma = nový `h2` s `id` a odkaz v `nav.toc`.
+4. Přidej do `index.html` jeden řádek `<li>` do `ul.sets` ve správném tématu: název, krátký popis a odkazy (`a.go` = Zadání, dál Řešení, případně Postupy). Odkazy jsou vždy jen jedno slovo, bez čísel úloh. Čísla úloh patří až na danou stránku. Nové sadě dej štítek `<span class="new">nové</span>` a u předchozích nových sad ho odeber. Uprav „Doporučené pořadí“ daného tématu. Nové téma = nový `h2` s `id`. Do menu `nav.toc` nová témata nepřidávej: menu musí zůstat na jednom řádku (Typové úlohy z testů, Na co si dát pozor, Objednat doučování).
 5. Spusť kontrolu vzorců (viz níže).
 6. Ukaž mi změny a vyžádej potvrzení. Teprve potom commit a push.
 
